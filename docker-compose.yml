@@ -1,0 +1,11 @@
+services:
+
+  user_service:
+    build: ./user_service
+    ports:
+      - "4001:4001"
+
+  product_service:
+    build: ./product_service
+    ports:
+      - "4002:4002"
